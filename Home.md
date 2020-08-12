@@ -1,1 +1,2 @@
-Welcome to the wiki wiki!
+# 0x00 PROGRAMING LANGUAGE
+- JS

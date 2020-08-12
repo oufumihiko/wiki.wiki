@@ -1,2 +1,2 @@
 # 0x00 PROGRAMING LANGUAGE
-- JS
+- [JavaScript](https://github.com/oufumihiko/wiki/wiki/JavaScript)
